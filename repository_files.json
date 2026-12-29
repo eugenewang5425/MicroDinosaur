@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
   "repository": "eugenewang5425/MicroDinosaur",
-  "published_on": "2026-11-08",
-  "scope": "Latest OS-M02 CAD/print, HAT candidate, host software, IMU probes and perception only; latest whole-body zero calibration fixture",
+  "published_on": "2026-12-29",
+  "scope": "OS-M02 CAD, print and zero fixture, HAT candidate, host software, IMU probes, perception and selected 2.x gait results",
   "model_path": "current/MicroDinosaur_Current.blend",
   "inventory_excludes_itself": true,
   "files": [
@@ -13,8 +13,8 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 7497,
-      "sha256": "f8d11992e5a2c551fabaad966420bfd7bfb152cc8b4a7655cb8029dd99821f32"
+      "bytes": 7566,
+      "sha256": "d54b756be39a768bd2209859f7d3ecdf8f563a42e932db8fe8f931c793ffba61"
     },
     {
       "path": "AGENTS.md",
@@ -33,8 +33,8 @@
     },
     {
       "path": "PROJECT_STATUS.md",
-      "bytes": 2475,
-      "sha256": "0f455682c33a48aabc314f34c2ff514918d6d2fce00da92592a0b67725a70fa0"
+      "bytes": 2996,
+      "sha256": "aa085d59a6b6a9990b34a119507bdbd69baae9afe182d06a018f190be5fde8eb"
     },
     {
       "path": "PUBLICATION_CHECKS.json",
@@ -43,8 +43,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 2688,
-      "sha256": "b5426530d593d29d7fd157be3d5d2933137dd5a4b71e0111c7caf59011ffe61e"
+      "bytes": 3253,
+      "sha256": "46d783d056343658b5a9c5d5038b3a7b49684952a23c837e6e6048ba512636f0"
     },
     {
       "path": "current/MicroDinosaur_Current.blend",
@@ -515,6 +515,21 @@
       "path": "hardware/imu/zero3w/probe.py",
       "bytes": 5603,
       "sha256": "fc13ec419564c9a11026a38660abfc00ba9a5ab8477c7fe5217bc3c447347004"
+    },
+    {
+      "path": "results/README.md",
+      "bytes": 5090,
+      "sha256": "df64121f4d814ed6f2f4cf3d52150da36345163a29e8eb78fb93e3c78281c129"
+    },
+    {
+      "path": "results/gait.csv",
+      "bytes": 2106,
+      "sha256": "c096fbe127eb6cadddda8fbacc06cd8bb9cc67f13c21e16e4654382ae1500a3b"
+    },
+    {
+      "path": "results/walk.png",
+      "bytes": 360191,
+      "sha256": "dc8ccca6eafc884b5521ac1751707a5099cb6308ffb7d1051f6407186d3179dc"
     },
     {
       "path": "scripts/rebuild_public_manifests.py",
