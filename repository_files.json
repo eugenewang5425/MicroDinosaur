@@ -14,7 +14,7 @@
     {
       "path": ".gitignore",
       "bytes": 7656,
-      "sha256": "47af8b5d2104a55f5262bb2b9b4dca2397a7d20a4ce24269fc0921a81b347b36"
+      "sha256": "1aa3e41145c7b3e5a790261bebe03384096963baa8f03de3f9213dc66b0b3775"
     },
     {
       "path": "AGENTS.md",
@@ -43,8 +43,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4761,
-      "sha256": "b5fafe78c7a4d55220abff15ac568e6c01a247df629235fbb88e2bdb451a65cb"
+      "bytes": 4774,
+      "sha256": "a7879c5256cb6395f8f479de832275fd326994c170a88cea0a845d4c2a4aada9"
     },
     {
       "path": "current/MicroDinosaur_Current.blend",
@@ -527,24 +527,24 @@
       "sha256": "50ef9566b042d9bbe227836fb40baacd879781c5ee2fefaac3292d200fcb2131"
     },
     {
-      "path": "results/microdinosaur.png",
-      "bytes": 1225895,
-      "sha256": "0d4df7caca30fb055c6310bdf00dc22597e792ec97b2af30fbab9d154d23d50c"
+      "path": "results/relief-stop.png",
+      "bytes": 238446,
+      "sha256": "cda6000d48bd5c44567d33c92489aa954a957b0fc89d143a28fa6425831a0a2d"
     },
     {
-      "path": "results/microdinosaur.webp",
-      "bytes": 2248714,
-      "sha256": "2568caa74175c7b4d057190d6432a876d781738a6b1526d6e5e47ef15c7ccecb"
+      "path": "results/relief-stop.webp",
+      "bytes": 1319510,
+      "sha256": "a911e42285cc4d71b673073deaaac1f5ac76ef9b8dd0c2ae4211f8f96629dc15"
     },
     {
-      "path": "results/walk-stop.png",
-      "bytes": 255160,
-      "sha256": "1dec21af6d0b0f89c4ed7f919e804576c72984150eab0861de83a9ead41eb2d7"
+      "path": "results/relief-walk.png",
+      "bytes": 1164539,
+      "sha256": "9c02f371584ce8009a451feecb160e48c65fdb0efe110e6bfdb093ba5224c712"
     },
     {
-      "path": "results/walk-stop.webp",
-      "bytes": 1386414,
-      "sha256": "e6b1fae489f274d427eb467d69f1888fd112889b2100b848a334774a45932284"
+      "path": "results/relief-walk.webp",
+      "bytes": 2005126,
+      "sha256": "b26904bcbdc8b1fc9cf2a6c0407e5d2409624f3e64ee3129a9c9ebca0b6c6c09"
     },
     {
       "path": "scripts/rebuild_public_manifests.py",
