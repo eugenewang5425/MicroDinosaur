@@ -1,8 +1,8 @@
 <h1 align="center">MicroDinosaur</h1>
 
 <p align="center">
-  <strong>同一双腿，三种机身。尾巴会让双足机器人走得更快吗？</strong><br>
-  <em>A small biped built to study how body shape and actuator response affect walking speed.</em>
+  <strong>小型双足机器人机构设计、仿真强化学习与实机运动控制</strong><br>
+  <em>Mechanical design, reinforcement learning and locomotion control for a small bipedal robot</em>
 </p>
 
 <picture>
@@ -18,15 +18,19 @@
   <a href="https://github.com/eugenewang5425/MicroDinosaur/releases/tag/mechanics-2.x"><b>CAD 与打印件</b></a>　·　<a href="https://github.com/eugenewang5425/MicroDinosaur/releases/tag/simulation-1.0"><b>MuJoCo 示例</b></a>　·　<a href="https://github.com/eugenewang5425/MicroDinosaur/releases/tag/control-1.1.0-preview.1"><b>控制器预览</b></a>
 </p>
 
-MicroDinosaur 从 [Microduck](https://github.com/pollen-robotics/microduck) 出发，保留可动头颈和双腿，为 S288 舵机重新设计了躯干、电池仓和双关节尾巴。三种构型都能在 MuJoCo 中起步、前进和停下。长尾原型机已能在地面低速迈步。
+MicroDinosaur 是基于 [Microduck](https://github.com/pollen-robotics/microduck) 二次开发的小型双足机器人。针对 S288 舵机重新设计了躯干、电池仓及尾部传动机构，目前已完成长尾、短尾和无尾三种构型的设计。
 
-## 速度上限与实机行走
+## 仿真研究
 
-**仿真研究**　我们在 MuJoCo 中模拟舵机齿隙、传动弹性和力矩限制，分别优化三种机身的步态，探索持续直行的速度上限。使用标称参数时，长尾比短尾步幅更大、速度更快。换用一组响应更快的传动参数后，短尾的步频更高，速度反超长尾。仅提高力矩上限时，排名没有反转。
+在 MuJoCo 中分别训练三种构型的步态，研究机身结构与执行器性能对持续行走速度上限的影响。每组对比中，三种构型采用相同的舵机参数。
 
-**实机控制**　长尾原型机结合躯干 IMU 和关节反馈，通过两路总线控制 17 个关节。目前的重点是让机器人在减速时平稳地把重量移回双脚。公开的控制器预览可离线运行。
+采用标称参数时，长尾构型的步幅更大，行走速度高于短尾构型。仅提高力矩上限时，两者的速度排序没有变化。提高传动系统的响应速度后，短尾构型的步频更高，行走速度超过了长尾构型。
 
-## 在电脑上试走
+## 实机控制
+
+根据 S288 舵机的实测数据标定动力学模型，考虑传动弹性、齿隙和力矩限制，开展步态训练与实机迁移。长尾原型机通过双总线控制 17 个关节，结合躯干姿态与关节反馈，已实现低速迈步。公开的控制器预览版仅供离线运行。
+
+## 运行仿真示例
 
 解压 [MuJoCo 示例包](https://github.com/eugenewang5425/MicroDinosaur/releases/download/simulation-1.0/MicroDinosaur-Simulation.zip)，在 `MicroDinosaur-Simulation` 目录中使用 Python 3.12 运行。示例自带步态权重，可在 CPU 上运行。
 
