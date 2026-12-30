@@ -14,6 +14,10 @@ HAT 改编自 Pollen RPI Robot HAT，保留 Apache-2.0 许可、设计出处和�
 
 固定 MiDaS RKNN 权重源于 Intel ISL MiDaS Small，保留 [MIT 许可](software/perception/MiDaS_LICENSE)。RKNN SDK、Blender、KiCad、编译器和厂家安装程序不随包分发。相关名称属于各自权利人，不表示官方认证或背书。
 
+## 步态演示场景
+
+木栈桥取自 Rico Cilliers 的 [Modular Wooden Pier](https://polyhaven.com/a/modular_wooden_pier)，海岸全景采用 Dimitrios Savva 与 Jarod Guest 的 [Ivy Beach Sunrise](https://polyhaven.com/a/ivy_beach_sunrise)。两项环境素材由 [Poly Haven 以 CC0 提供](https://polyhaven.com/license)。栈桥经调平和重排，仅用于渲染。步态取自平地仿真。
+
 ## 发布包
 
 三份里程碑压缩包分别覆盖机械装配、仿真运行和控制核心。上游模型条款随衍生几何保留。上游代码的许可证只适用于相应内容。本次发布没有为本项目新增代码、策略权重或动作参数另行指定许可。

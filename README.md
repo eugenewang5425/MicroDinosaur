@@ -10,11 +10,11 @@
 </p>
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="results/relief-walk.png">
-  <img src="results/relief-walk.webp" alt="三台红色 MicroDinosaur 在等高线山谷前行走，从左到右为无尾、短尾和长尾" width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="results/pier-walk.png">
+  <img src="results/pier-walk.webp" alt="三台红色 MicroDinosaur 沿海边木栈桥行走，从左到右为无尾、短尾和长尾" width="100%">
 </picture>
 
-*从左至右为 2.1 无尾、2.2 短尾、2.0 长尾。步态由 MuJoCo 计算，Blender Cycles 渲染。各段分别调整了播放速度，便于循环观察。*
+*从左至右为 2.1 无尾、2.2 短尾、2.0 长尾。步态由 MuJoCo 计算，Blender Cycles 渲染。为便于循环，三个片段分别调整了播放速度和整体位移，不能据此比较步速。*
 
 MicroDinosaur 从 [Pollen Robotics 的 Microduck](https://github.com/pollen-robotics/microduck) 出发，保留双足与可动头颈，重新设计了适配 S288 的躯干、竖置电池仓和双关节尾巴。把同一套头和腿装到三种身体上，就能试试尾巴如何影响迈步、换重和停车。
 
@@ -42,8 +42,8 @@ python run.py 2.0
 ## 从仿真到原型机
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="results/relief-stop.png">
-  <img src="results/relief-stop.webp" alt="左为长尾仿真停车，右为长尾实机试走后向后倾倒" width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="results/pier-stop.png">
+  <img src="results/pier-stop.webp" alt="左为长尾仿真停车，右为长尾实机试走后向后倾倒" width="100%">
 </picture>
 
 *左为 MuJoCo 闭环仿真的 Blender 回放，右为 17 轴长尾原型机试走。两段记录未做时间同步。*
