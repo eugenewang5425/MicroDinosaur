@@ -1,15 +1,41 @@
-# 当前机械设计
+# MicroDinosaur 2.x　装配与打印
 
-发布核对：2026-11-07。阶段 **OS-M02**，几何状态 `edit_20261102_090559`。
+[下载机械包](https://github.com/eugenewang5425/MicroDinosaur/releases/download/mechanics-2.x/MicroDinosaur-Mechanics.zip)　·　[项目首页](README.md)　·　[早期 OS-M02](current/README.md)
 
-唯一整机入口为 [MicroDinosaur_Current.blend](current/MicroDinosaur_Current.blend)，配套 [MicroDinosaur_Print.3mf](current/MicroDinosaur_Print.3mf)。文件名保持固定，小尺寸、公差和排盘修改不升级整机阶段。文件身份见 [current_manifest.json](current/current_manifest.json)。
+打开 `CAD` 下对应的 Blender 文件。模型使用毫米，保留部件、层级和原驱动，可在 Blender 5.2 中编辑。三份文件都可独立打开。
 
-- 150 对象、124 网格、6 条保留驱动；19 个精细舵机实例属于参照，不是打印件，也不表示全部关节都已驱动。
-- 主工程 8 盘 30 件，逐盘件数为 `[10,5,8,2,1,1,2,1]`；脸板第 1 盘、相机盖第 2 盘、头底座第 5 盘、电池座第 6 盘、TPU 牙床第 7 盘、骨架第 8 盘。
-- 当前最新改动为两件 yaw2roll 相向圆耳共四个安装导孔 Ø2.1→Ø1.8 mm，孔轴和深度不变。已在保存的 CAD 与原生 3MF 中逐孔复核，第 1 盘原生切片无警告；其余 28 个打印网格及原工艺、材料和摆放保留。
-- 相机四柱名义孔距 21×13.5 mm，柱高 6.3 mm，Ø1.7×5.2 mm 盲导孔；13.5 mm 由照片推算，尚需实物核对。相机盖采用中央贯通、三卡扣方案，须与当前脸板配对使用。
-- 两腿大轴承凸台为 Ø15.9→Ø16.1→Ø16.2 mm 的连续单调曲面，其余大凸台保持既有尺寸；不追加全局打印补偿。
+| 机型 | 装配 | 需要的 STL 目录 |
+| --- | --- | --- |
+| 2.0 长尾 | 17 台舵机，保留 5 条头颈驱动 | Common + 2.0-2.2-Tailed + 2.0 |
+| 2.1 无尾 | 15 台舵机，14 条驱动，下巴固定 | Common + 2.1 |
+| 2.2 短尾 | 17 台舵机，17 条驱动 | Common + 2.0-2.2-Tailed + 2.2 |
 
-最新检查见 [四孔结果](current/validation/current_opposed_mount_holes.json)、[保存网格测量](current/validation/saved_validation.json)、[打印工程检查](current/validation/project_validation.json) 和 [切片结果](current/validation/slice_validation.json)。这些是已有检查的整理，本次没有重新建模、切片或下发打印。
+## 选件
 
-实物配合、螺丝咬合、承载、线束避让、完整连续运动和制造验收尚未完成。原结构中的已知局部落座接触保留。当前发布包没有可直接用于该 OS-M02 的已验收全身质量/惯量台账或整机步态策略。
+- `Common` 是头部、颈部、腿部和电池底垫。带 `Mirror` 的文件是对侧零件。各 STL 单独导出，装配位置看 CAD。
+- `2.0-2.2-Tailed` 是长尾和短尾共用的尾舵机支架及颈根防撞壳。无尾装配不装这两件。2.0 换成 2.2 要替换躯干和尾梁，另核对颈部舵盘相位。
+- `Fixture-2.0` 是长尾专用 R9 零位架。前架、后架和可拆头颈柱各一件。先装前架与头颈柱，双脚落座后再从下方拼后架。无尾和短尾尚未核验该夹具。
+- 舵机、轴承、舵盘、螺丝、电池和电控需另备。装配中的电池块只标示空间。先核对电池包实物、出线和拆装空间。
+
+![长尾版零位架与头颈柱装配示意](results/fixture.png)
+
+## 排盘
+
+`3MF` 中的六个 Bambu Studio 工程覆盖以下部件。已选工程的部件无需重复导入 STL。
+
+| 工程 | 打印内容 |
+| --- | --- |
+| 2.0-Body | 长尾躯干及一体电池仓 |
+| 2.0-Tail | 长尾尾梁 |
+| 2.1-2.2-Bodies | 无尾、短尾躯干同盘。只做一台时移除另一件 |
+| 2.2-Tail | 短尾尾梁 |
+| Shared-TailCradle | 带尾机型的俯仰舵机支架 |
+| Fixture-2.0-Fixture-R9 | 第一盘前架，第二盘后架和放倒的头颈柱 |
+
+其余零件需要自行定向、排盘和切片。先区分脚底、软牙床及电池垫等柔性件与刚性件。STL 的原点已移到包围盒下角，保留装配朝向。请按实际打印机重新切片。
+
+## 试装前
+
+核对打印机、材料、喷嘴、支撑及孔位。S288 使用六孔舵盘，2.1 和 2.2 采用校正舵盘相位后的装配。检查螺钉啮合深度、花键位置和关节活动空间。若有卡滞，停下检查装配。2.x 仍是研究原型，实物配合、强度和承载待验证。
+
+[项目主页](https://github.com/eugenewang5425/MicroDinosaur) · [上游模型说明](source/microduck_rl/MODEL_LICENSE_NOTE.md)

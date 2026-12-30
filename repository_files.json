@@ -1,8 +1,8 @@
 {
   "schema_version": 4,
   "repository": "eugenewang5425/MicroDinosaur",
-  "published_on": "2026-12-30",
-  "scope": "OS-M02 CAD, print and zero fixture, HAT candidate, host software, IMU probes, perception and selected 2.x gait results",
+  "published_on": "2026-12-31",
+  "scope": "Public project guides and release links, OS-M02 legacy CAD and print files, fixture, HAT, IMU and perception",
   "model_path": "current/MicroDinosaur_Current.blend",
   "inventory_excludes_itself": true,
   "files": [
@@ -13,8 +13,8 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 7781,
-      "sha256": "71f71aad04c4c06f263c2aad2c8f06432a2a562fc513c0138aab65418c78dae4"
+      "bytes": 7654,
+      "sha256": "443383b1243eb444511e497c99bccf56201ae08a3a497bb63f47426ca7cace3c"
     },
     {
       "path": "AGENTS.md",
@@ -23,18 +23,18 @@
     },
     {
       "path": "CURRENT_DESIGN.md",
-      "bytes": 2007,
-      "sha256": "62dabc137dde06e5c845d2ddb9bfdd3f4a95f4f8d3964f7057539d68a804d56e"
+      "bytes": 2619,
+      "sha256": "ca760bf2a191d33d58acf11ba8b7d4f4665194732bd02921c5203384c4e22fec"
     },
     {
       "path": "NOTICE.md",
-      "bytes": 1252,
-      "sha256": "fa5029b85bba4590e22d760e8425ff7cb149177a4ded25b25ba796d46f2753f2"
+      "bytes": 1565,
+      "sha256": "dc8148ce6f299bc7ee1dcd4afc99de5b4bc59808035f5db8202fa32cd7156c60"
     },
     {
       "path": "PROJECT_STATUS.md",
-      "bytes": 7977,
-      "sha256": "302d458f9e343cb61b0289dbbc4e517c3370e12bc6ccf58967f8025e7d248dea"
+      "bytes": 2508,
+      "sha256": "6fe226e395c62efb990565a1a66e0985a338452348ca182c9bd3b77b47fd4264"
     },
     {
       "path": "PUBLICATION_CHECKS.json",
@@ -43,8 +43,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5101,
-      "sha256": "fb00db497fd7c4eb3db6f498fd0b9c103edab5131e5481f782a27db10d0ad334"
+      "bytes": 4581,
+      "sha256": "0a563d72d479cc147681f4ad6e89baad8145db1646ba8584db2aa4d9f2f50ca5"
     },
     {
       "path": "current/MicroDinosaur_Current.blend",
@@ -58,8 +58,8 @@
     },
     {
       "path": "current/README.md",
-      "bytes": 950,
-      "sha256": "ad57f5b266d4505d473be4eabf27c7d7859e71117e19a087e9d2361cbcf10446"
+      "bytes": 3014,
+      "sha256": "e7a11612361883d48a550b8ff3f1d7cbb9d689f5453fa4dfbf500cac9e2e3654"
     },
     {
       "path": "current/calibration_fixture/BodyStand.stl",
@@ -518,53 +518,23 @@
     },
     {
       "path": "results/README.md",
-      "bytes": 8100,
-      "sha256": "2a5ae133b49ab087f014b5e99d9938b5bafe51900a5208f1504249b5ef4c5ebc"
+      "bytes": 2332,
+      "sha256": "fb53c462da19931b8e1a5ed5b60ec62f48eaaa05988683380feb7e114643f2b2"
     },
     {
-      "path": "results/bodies.png",
-      "bytes": 878790,
-      "sha256": "cf9662f1b087f36fe4d3b35950f82c701b67696320a1324dcdef04eb478dca65"
+      "path": "results/fixture.png",
+      "bytes": 481413,
+      "sha256": "50ef9566b042d9bbe227836fb40baacd879781c5ee2fefaac3292d200fcb2131"
     },
     {
-      "path": "results/brake.png",
-      "bytes": 119959,
-      "sha256": "4cbc54f5c5747081fa4262e2330af25899278ba8037dc03e22fa4711af6c5df7"
+      "path": "results/microdinosaur.gif",
+      "bytes": 5621979,
+      "sha256": "a304b0fca7c8a94efddbc10812229d8f73057ab6d5cb0e197deb40bbf3d4f846"
     },
     {
-      "path": "results/braking.csv",
-      "bytes": 1870,
-      "sha256": "886dc8b9345dd7064a6b148aaa855a87041d3057590ab2f9fa406de405678417"
-    },
-    {
-      "path": "results/gait.csv",
-      "bytes": 5045,
-      "sha256": "7fb03604ceb1cfe423b3ac78c1c6c11be3ac365e9f569d1248e64072357b9335"
-    },
-    {
-      "path": "results/pairs.png",
-      "bytes": 71104,
-      "sha256": "1459d0c3e62b5bca64b5c35dda0c1c22259a7be7ae8988e52f83a9a726f124ef"
-    },
-    {
-      "path": "results/sweep.png",
-      "bytes": 205772,
-      "sha256": "0a22ddc36962c45e80dd6aac51c58e696622a7c18761f745b92583949890799e"
-    },
-    {
-      "path": "results/transfer.csv",
-      "bytes": 19110,
-      "sha256": "5e4a9bd4e42fd3de570a709c4ae1341c8af241d5c5f53e812a15427da2903233"
-    },
-    {
-      "path": "results/trials.csv",
-      "bytes": 85123,
-      "sha256": "c93caca73a4eb46208d7ea3ce875b1422d6f74e254df84858428d2e1640e28d5"
-    },
-    {
-      "path": "results/verify.py",
-      "bytes": 5095,
-      "sha256": "761331dfc404b7c6a97678df698f2b41c1ed7d60f5fa722a466ddb6f46f64d0d"
+      "path": "results/microdinosaur.png",
+      "bytes": 180172,
+      "sha256": "7763cbb4ff3ea15522972f2868c5a4ed0a853fe17e2c5e717906723585a6fd28"
     },
     {
       "path": "results/walk-stop.gif",
@@ -575,11 +545,6 @@
       "path": "results/walk-stop.png",
       "bytes": 126420,
       "sha256": "0c3accf68e5203437f35cfc2ca1a333b7ca2eb6f21aaafea3f59136595dd2b67"
-    },
-    {
-      "path": "results/walk.png",
-      "bytes": 360191,
-      "sha256": "dc8ccca6eafc884b5521ac1751707a5099cb6308ffb7d1051f6407186d3179dc"
     },
     {
       "path": "scripts/rebuild_public_manifests.py",
