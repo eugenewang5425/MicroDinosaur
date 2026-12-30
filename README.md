@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/eugenewang5425/MicroDinosaur/releases/tag/mechanics-2.x"><b>CAD 与打印件</b></a>　·　<a href="https://github.com/eugenewang5425/MicroDinosaur/releases/tag/simulation-1.0"><b>MuJoCo 示例</b></a>　·　<a href="https://github.com/eugenewang5425/MicroDinosaur/releases/tag/control-1.1.0-preview.1"><b>控制器预览</b></a>
+  <a href="https://github.com/eugenewang5425/MicroDinosaur/releases/tag/mechanics-2.x"><b>CAD 与打印</b></a> · <a href="https://github.com/eugenewang5425/MicroDinosaur/releases/tag/simulation-1.0"><b>仿真示例</b></a> · <a href="https://github.com/eugenewang5425/MicroDinosaur/releases/tag/control-1.1.0-preview.1"><b>控制器预览</b></a>
 </p>
 
 MicroDinosaur 是基于 [Microduck](https://github.com/pollen-robotics/microduck) 二次开发的小型双足机器人。针对 S288 舵机重新设计了躯干、电池仓及尾部传动机构，目前已完成长尾、短尾和无尾三种构型的设计。
