@@ -159,3 +159,13 @@
 !/results/README.md
 !/results/gait.csv
 !/results/walk.png
+!/results/bodies.png
+!/results/brake.png
+!/results/braking.csv
+!/results/pairs.png
+!/results/sweep.png
+!/results/transfer.csv
+!/results/trials.csv
+!/results/verify.py
+!/results/walk-stop.gif
+!/results/walk-stop.png
