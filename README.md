@@ -1,12 +1,8 @@
 <h1 align="center">MicroDinosaur</h1>
 
 <p align="center">
-  <strong>一款双足机器人，三种身体构型</strong><br>
-  <em>A small biped with three body designs, built around S288 servos and MuJoCo.</em>
-</p>
-
-<p align="center">
-  <a href="https://github.com/eugenewang5425/MicroDinosaur/releases/download/mechanics-2.x/MicroDinosaur-Mechanics.zip"><b>机械 ↓</b></a>　·　<a href="https://github.com/eugenewang5425/MicroDinosaur/releases/download/simulation-1.0/MicroDinosaur-Simulation.zip"><b>仿真 ↓</b></a>　·　<a href="https://github.com/eugenewang5425/MicroDinosaur/releases/download/control-1.1.0-preview.1/MicroDinosaur-Control.zip"><b>控制 ↓</b></a>　·　<a href="https://github.com/eugenewang5425/MicroDinosaur/releases">版本</a>
+  <strong>同一双腿，三种机身。尾巴会让双足机器人走得更快吗？</strong><br>
+  <em>A small biped built to study how body shape and actuator response affect walking speed.</em>
 </p>
 
 <picture>
@@ -14,54 +10,34 @@
   <img src="results/pier-walk.webp" alt="三台红色 MicroDinosaur 沿海边木栈桥行走，从左到右为无尾、短尾和长尾" width="100%">
 </picture>
 
-*从左至右为 2.1 无尾、2.2 短尾、2.0 长尾。步态由 MuJoCo 计算，Blender Cycles 渲染。为便于循环，三个片段分别调整了播放速度和整体位移，不能据此比较步速。*
+<p align="center">
+  <sub>从左到右为无尾、短尾、长尾。MuJoCo 步态经 Blender 渲染，播放节奏已调整。</sub>
+</p>
 
-MicroDinosaur 从 [Pollen Robotics 的 Microduck](https://github.com/pollen-robotics/microduck) 出发，保留双足与可动头颈，重新设计了适配 S288 的躯干、竖置电池仓和双关节尾巴。把同一套头和腿装到三种身体上，就能试试尾巴如何影响迈步、换重和停车。
+<p align="center">
+  <a href="https://github.com/eugenewang5425/MicroDinosaur/releases/tag/mechanics-2.x"><b>CAD 与打印件</b></a>　·　<a href="https://github.com/eugenewang5425/MicroDinosaur/releases/tag/simulation-1.0"><b>MuJoCo 示例</b></a>　·　<a href="https://github.com/eugenewang5425/MicroDinosaur/releases/tag/control-1.1.0-preview.1"><b>控制器预览</b></a>
+</p>
 
-## 先让它走起来
+MicroDinosaur 从 [Microduck](https://github.com/pollen-robotics/microduck) 出发，保留可动头颈和双腿，为 S288 舵机重新设计了躯干、电池仓和双关节尾巴。三种构型都能在 MuJoCo 中起步、前进和停下。长尾原型机已能在地面低速迈步。
 
-下载 [MuJoCo 仿真包](https://github.com/eugenewang5425/MicroDinosaur/releases/download/simulation-1.0/MicroDinosaur-Simulation.zip)，解压后进入 `MicroDinosaur-Simulation`。推荐使用 Python 3.12 的独立环境。示例自带步态权重，在 CPU 上运行。
+## 速度上限与实机行走
+
+**仿真研究**　我们在 MuJoCo 中模拟舵机齿隙、传动弹性和力矩限制，分别优化三种机身的步态，探索持续直行的速度上限。使用标称参数时，长尾比短尾步幅更大、速度更快。换用一组响应更快的传动参数后，短尾的步频更高，速度反超长尾。仅提高力矩上限时，排名没有反转。
+
+**实机控制**　长尾原型机结合躯干 IMU 和关节反馈，通过两路总线控制 17 个关节。目前的重点是让机器人在减速时平稳地把重量移回双脚。公开的控制器预览可离线运行。
+
+## 在电脑上试走
+
+解压 [MuJoCo 示例包](https://github.com/eugenewang5425/MicroDinosaur/releases/download/simulation-1.0/MicroDinosaur-Simulation.zip)，在 `MicroDinosaur-Simulation` 目录中使用 Python 3.12 运行。示例自带步态权重，可在 CPU 上运行。
 
 ```sh
 python -m pip install -r requirements.txt
 python run.py 2.0
 ```
 
-窗口中会看到长尾龙从初始姿态站起、向前走、减速停下。把最后的 `2.0` 换成 `2.1` 或 `2.2` 就能换一台。没有图形环境时加 `--headless`。 [仿真使用说明 →](results/README.md)
+把 `2.0`（长尾）换成 `2.1`（无尾）或 `2.2`（短尾）即可切换机身。三种示例均使用标称传动参数。
 
-## 选一副身体
-
-| 机型 | 结构 | 适合用来做什么 |
-| --- | --- | --- |
-| **2.0 长尾** | 17 台舵机，尾根可左右摆、上下抬 | 从现有原型机出发，研究头尾协调和重心转移 |
-| **2.1 无尾** | 去掉尾部两轴，颈根靠近髋部，保留下巴舵机并固定闭嘴 | 和原鸭式布局对照，观察双腿如何独立维持平衡 |
-| **2.2 短尾** | 保留 17 轴，缩短躯干与尾梁，整机比长尾短约 66.5 mm | 对比相近重心下，机身长度和质量分布对步态的影响 |
-
-三款共用一批头部和腿部零件。机械包按机型分好 STL，附可编辑的 Blender 装配、躯干和尾部打印工程，以及长尾专用的 R9 零位架。[装配与打印指南 →](CURRENT_DESIGN.md)
-
-## 从仿真到原型机
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="results/pier-stop.png">
-  <img src="results/pier-stop.webp" alt="左为长尾仿真停车，右为长尾实机试走后向后倾倒" width="100%">
-</picture>
-
-*左为 MuJoCo 闭环仿真的 Blender 回放，右为 17 轴长尾原型机试走。两段记录未做时间同步。*
-
-**仿真**把舵机转子和关节输出分开，模拟换向时的齿隙、弹性和扭矩限制。每种机型都配有自己的步态和停车参数。
-
-**实机**由 Radxa ZERO 3W、躯干 IMU 和两路舵机总线组成控制链。长尾原型机已经能低速迈步，撤掉前进指令时仍有后倒问题。公开的 [17 轴控制核心](https://github.com/eugenewang5425/MicroDinosaur/releases/download/control-1.1.0-preview.1/MicroDinosaur-Control.zip) 可离线检查动作切换和目标角约束，暂不提供整机上电运行包。
-
-## 继续开发
-
-| 我想做的事 | 入口 |
-| --- | --- |
-| 改躯干、选打印件、安装零位架 | [机械设计](CURRENT_DESIGN.md) |
-| 换构型、修改步态或传动参数 | [MuJoCo 模型和仿真入口](results/README.md) |
-| 理解站立、行走、下蹲和起身的切换 | [控制核心与反馈接口](PROJECT_STATUS.md) |
-| 查看传感器、双总线和头板 | [IMU](hardware/imu/README.md) · [S288 接口](hardware/head_hat/software/README.md) · [KiCad](hardware/head_hat/README.md) |
-| 运行板载深度感知 | [相机与 RKNN](software/perception/README.md) |
-| 查找早期 OS-M02 的八盘工程 | [旧机械包](current/README.md) |
+[装配与打印](CURRENT_DESIGN.md)　·　[控制器接口](PROJECT_STATUS.md)　·　[硬件设计](hardware/head_hat/README.md)　·　[板载感知](software/perception/README.md)
 
 ## 来源与许可
 
