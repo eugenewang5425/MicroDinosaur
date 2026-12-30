@@ -13,8 +13,8 @@
     },
     {
       "path": ".gitignore",
-      "bytes": 7654,
-      "sha256": "443383b1243eb444511e497c99bccf56201ae08a3a497bb63f47426ca7cace3c"
+      "bytes": 7656,
+      "sha256": "47af8b5d2104a55f5262bb2b9b4dca2397a7d20a4ce24269fc0921a81b347b36"
     },
     {
       "path": "AGENTS.md",
@@ -43,8 +43,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4581,
-      "sha256": "0a563d72d479cc147681f4ad6e89baad8145db1646ba8584db2aa4d9f2f50ca5"
+      "bytes": 4761,
+      "sha256": "b5fafe78c7a4d55220abff15ac568e6c01a247df629235fbb88e2bdb451a65cb"
     },
     {
       "path": "current/MicroDinosaur_Current.blend",
@@ -527,24 +527,24 @@
       "sha256": "50ef9566b042d9bbe227836fb40baacd879781c5ee2fefaac3292d200fcb2131"
     },
     {
-      "path": "results/microdinosaur.gif",
-      "bytes": 5621979,
-      "sha256": "a304b0fca7c8a94efddbc10812229d8f73057ab6d5cb0e197deb40bbf3d4f846"
-    },
-    {
       "path": "results/microdinosaur.png",
-      "bytes": 180172,
-      "sha256": "7763cbb4ff3ea15522972f2868c5a4ed0a853fe17e2c5e717906723585a6fd28"
+      "bytes": 1225895,
+      "sha256": "0d4df7caca30fb055c6310bdf00dc22597e792ec97b2af30fbab9d154d23d50c"
     },
     {
-      "path": "results/walk-stop.gif",
-      "bytes": 3826671,
-      "sha256": "4d164692f29b34fd5d21c19264e9162e0d8004302bbd7c7cfbe8dd6cc41e4a7c"
+      "path": "results/microdinosaur.webp",
+      "bytes": 2248714,
+      "sha256": "2568caa74175c7b4d057190d6432a876d781738a6b1526d6e5e47ef15c7ccecb"
     },
     {
       "path": "results/walk-stop.png",
-      "bytes": 126420,
-      "sha256": "0c3accf68e5203437f35cfc2ca1a333b7ca2eb6f21aaafea3f59136595dd2b67"
+      "bytes": 255160,
+      "sha256": "1dec21af6d0b0f89c4ed7f919e804576c72984150eab0861de83a9ead41eb2d7"
+    },
+    {
+      "path": "results/walk-stop.webp",
+      "bytes": 1386414,
+      "sha256": "e6b1fae489f274d427eb467d69f1888fd112889b2100b848a334774a45932284"
     },
     {
       "path": "scripts/rebuild_public_manifests.py",
